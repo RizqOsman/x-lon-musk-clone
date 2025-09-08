@@ -1,0 +1,14 @@
+{
+  "name": "cloned-website",
+  "version": "1.0.0",
+  "description": "Cloned website with admin panel",
+  "scripts": {
+    "start": "concurrently \"python api.py 8001\" \"python -m http.server 8000\"",
+    "frontend": "python -m http.server 8000",
+    "backend": "python api.py 8001"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^7.0.0"
+  }
+}
